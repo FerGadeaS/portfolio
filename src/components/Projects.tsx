@@ -1,13 +1,13 @@
 
 const projects = [
   {
-    title: 'Reconocimiento facial y de emociones',
+    title: 'Reconocimiento facial y de emociones en el aula',
     description:
-      'Sistema web que utiliza Inteligencia Artificial para identificar estudiantes y analizar sus expresiones en tiempo real para clasificar emociones durante una clase.',
+      'Sistema web desarrollado con Django que utiliza reconocimiento facial para identificar estudiantes y analizar sus emociones en tiempo real durante una clase. Incluye gestión de usuarios, reconocimiento por roles y generación de reportes de sesiones.',
     technologies: ['Python', 'Django', 'TensorFlow', 'OpenCV', 'MySQL'],
     type: 'Proyecto académico',
-    status: 'En preparación',
-    github: null,
+    status: 'Publicado',
+    github: 'https://github.com/FerGadeaS/reconocimiento-facial-emociones',
   },
   {
     title: 'Pizarra colaborativa en tiempo real',
